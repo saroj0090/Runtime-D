@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "manifestVersion": 1,
+  "runtimeVersion": 1,
+  "generatedAt": "2026-12-15T17:11:25Z",
+  "scrapers": [
+    {
+      "id": "filemoon",
+      "name": "FileMoon",
+      "version": 1,
+      "enabled": true,
+      "sha256": "",
+      "url": "https://example.invalid/runtime/scrapers/filemoon.js",
+      "filename": "filemoon.js",
+      "priority": 100,
+      "supportedTypes": ["movie", "tv"]
+    },
+    {
+      "id": "streamwish",
+      "name": "StreamWish",
+      "version": 1,
+      "enabled": true,
+      "sha256": "",
+      "url": "https://example.invalid/runtime/scrapers/streamwish.js",
+      "filename": "streamwish.js",
+      "priority": 95,
+      "supportedTypes": ["movie", "tv"]
+    },
+    {
+      "id": "vidguard",
+      "name": "VidGuard",
+      "version": 1,
+      "enabled": true,
+      "sha256": "",
+      "url": "https://example.invalid/runtime/scrapers/vidguard.js",
+      "filename": "vidguard.js",
+      "priority": 90,
+      "supportedTypes": ["movie", "tv"]
+    },
+    {
+      "id": "doodstream",
+      "name": "DoodStream",
+      "version": 1,
+      "enabled": true,
+      "sha256": "",
+      "url": "https://example.invalid/runtime/scrapers/doodstream.js",
+      "filename": "doodstream.js",
+      "priority": 85,
+      "supportedTypes": ["movie", "tv"]
+    },
+    {
+      "id": "buzzheavier",
+      "name": "BuzzHeavier",
+      "version": 1,
+      "enabled": true,
+      "sha256": "",
+      "url": "https://example.invalid/runtime/scrapers/buzzheavier.js",
+      "filename": "buzzheavier.js",
+      "priority": 80,
+      "supportedTypes": ["movie", "tv"]
+    },
+    {
+      "id": "gdflix",
+      "name": "GDFlix",
+      "version": 1,
+      "enabled": true,
+      "sha256": "",
+      "url": "https://example.invalid/runtime/scrapers/gdflix.js",
+      "filename": "gdflix.js",
+      "priority": 80,
+      "supportedTypes": ["movie", "tv"]
+    },
+    {
+      "id": "hubcloud",
+      "name": "HubCloud",
+      "version": 1,
+      "enabled": true,
+      "sha256": "",
+      "url": "https://example.invalid/runtime/scrapers/hubcloud.js",
+      "filename": "hubcloud.js",
+      "priority": 80,
+      "supportedTypes": ["movie", "tv"]
+    },
+    {
+      "id": "mixdrop",
+      "name": "MixDrop",
+      "version": 1,
+      "enabled": true,
+      "sha256": "",
+      "url": "https://example.invalid/runtime/scrapers/mixdrop.js",
+      "filename": "mixdrop.js",
+      "priority": 80,
+      "supportedTypes": ["movie", "tv"]
+    },
+    {
+      "id": "voe",
+      "name": "Voe",
+      "version": 1,
+      "enabled": true,
+      "sha256": "",
+      "url": "https://example.invalid/runtime/scrapers/voe.js",
+      "filename": "voe.js",
+      "priority": 75,
+      "supportedTypes": ["movie", "tv"]
+    },
+    {
+      "id": "okru",
+      "name": "OK.ru",
+      "version": 1,
+      "enabled": true,
+      "sha256": "",
+      "url": "https://example.invalid/runtime/scrapers/okru.js",
+      "filename": "okru.js",
+      "priority": 70,
+      "supportedTypes": ["movie", "tv"]
+    },
+    {
+      "id": "gofile",
+      "name": "Gofile",
+      "version": 1,
+      "enabled": true,
+      "sha256": "",
+      "url": "https://example.invalid/runtime/scrapers/gofile.js",
+      "filename": "gofile.js",
+      "priority": 50,
+      "supportedTypes": ["movie", "tv"]
+    }
+  ]
+}
